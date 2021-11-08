@@ -6,7 +6,7 @@
 version: '3.7'
 services:
   saral-backend:
-    image: anuvaadio/${image}:${tag}
+    image: ${organisation}/${image}:${tag}
     deploy:
       replicas: 1
       update_config:
