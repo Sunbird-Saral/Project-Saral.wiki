@@ -1,9 +1,10 @@
-## Saral v1.0 Android App bundling
+## Folder Structure references
 
 >> `%FRONT_END_FOLDER% = Project-Saral/v1.0/frontend`
 
 >> `%BACK_END_FOLDER% = Project-Saral/v1.0/backend`
 
+## Saral v1.0 Android App bundling
 
 1. Open Terminal in `%FRONT_END_FOLDER%/SaralApp/android` folder
 
