@@ -4,19 +4,19 @@
 
 >> Change Directory to `Project-Saral/` folder and switch to release tag as per release notes. `git checkout tags/<tag_name>`
 
->> `%FRONT_END_FOLDER% = Project-Saral/v1.0/frontend`
+>> `%FRONTEND_FOLDER% = Project-Saral/v1.0/frontend`
 
->> `%BACK_END_FOLDER% = Project-Saral/v1.0/backend`
+>> `%BACKEND_FOLDER% = Project-Saral/v1.0/backend`
 
 ## Saral v1.0 Android App bundling
 
 1. Follow Frontend Setup steps @ [Developer Environment Setup](https://github.com/Sunbird-Saral/Project-Saral/wiki/Developer-Environment-Setup)
 
-2. Open Terminal in `%FRONT_END_FOLDER%/SaralApp/android` folder
+2. Open Terminal in `%FRONTEND_FOLDER%/SaralApp/android` folder
 
 >>  `gradlew clean`
 
-3. Open Terminal in `%FRONT_END_FOLDER%/SaralApp/android` folder
+3. Open Terminal in `%FRONTEND_FOLDER%/SaralApp/android` folder
 
 >> `gradlew assembleRelease`
 
@@ -32,7 +32,7 @@
 
 ## Generate Saral backend docker image release archive.
 
->> Open Terminal from `%BACK_END_FOLDER%` folder.
+>> Open Terminal from `%BACKEND_FOLDER%` folder.
 
 >> `docker build . -t saral-backend:<<release tag>>`
 
