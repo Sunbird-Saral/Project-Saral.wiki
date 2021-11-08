@@ -28,12 +28,6 @@
 
 >> https://jenkins.idc.tarento.com/job/Saral/job/deploy-to-poc/
 
-## Backend APIs
-
-`http://saral-xxx-api.anuvaad.org:3005`
-
-`https://saral-xxx-api.anuvaad.org`
-
 ## Public Certificates Setup on Developers Machine
 
 >[manually-generating-your-ssh-key-in-mac-os-x](https://docs.joyent.com/public-cloud/getting-started/ssh-keys/generating-an-ssh-key-manually/manually-generating-your-ssh-key-in-mac-os-x)
@@ -43,6 +37,6 @@
 
 ## Server availability Check
 
-> `curl -d '{"schoolId": "1","password": "tarento@123","classes": true}' -H 'Content-Type: application/json' http://saral-dev-api.anuvaad.org:3005/schools/login`
+> `curl -d '{"schoolId": "up001","password": "changeit","classes": true}' -H 'Content-Type: application/json' http://saral-dev-api.anuvaad.org:3005/schools/login`
 
-> `curl -d '{"schoolId": "1","password": "tarento@123","classes": true}' -H 'Content-Type: application/json' https://saral-dev-api.anuvaad.org:3005/schools/login`
+> `curl -d '{"schoolId": "1","password": "changeit","classes": true}' -H 'Content-Type: application/json' https://saral-dev-api.anuvaad.org:3005/schools/login`
