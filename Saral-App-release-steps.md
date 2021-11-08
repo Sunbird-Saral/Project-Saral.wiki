@@ -2,7 +2,7 @@
 
 >> Open Terminal and clone source code `git clone https://github.com/Sunbird-Saral/Project-Saral.git` 
 
->> Switch to tag from Project-Saral/ folder as given in release notes.  `git checkout tags/<tag_name>`
+>> Change Directory to `Project-Saral/` folder and switch to release tag as per release notes. `git checkout tags/<tag_name>`
 
 >> `%FRONT_END_FOLDER% = Project-Saral/v1.0/frontend`
 
@@ -10,7 +10,7 @@
 
 ## Saral v1.0 Android App bundling
 
-1. Open `%FRONT_END_FOLDER%/SaralApp/src/configs/config.js` and update **BASE_URL** to desired backend base URL.
+1. Follow Frontend Setup steps @ [Developer Environment Setup](https://github.com/Sunbird-Saral/Project-Saral/wiki/Developer-Environment-Setup)
 
 2. Open Terminal in `%FRONT_END_FOLDER%/SaralApp/android` folder
 
