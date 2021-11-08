@@ -1,12 +1,11 @@
-## Dev server Data Import
+## Backend server
 
 1. `ssh ubuntu@saral-xxx-api.anuvaad.org`
 2. `sudo su`
 3. `docker ps`
 4. `docker exec -it <container ID> bash`
 5. `docker service update saralpoc_gateway --force`
-6. `ssh -i <key> admin@server1.example.com -L 27017:server1.example.com:27017`
-7. `ssh user@localhost  -N -f -L 27017:saral-dev-api.anuvaad.org:27017`
+7. `ssh user@localhost  -N -f -L 27017:saral-xxx-api.anuvaad.org:27017`
 8. Commands to upload files:
  `scp <files> ubuntu@saral-xxx-api.anuvaad.org:/home/ubuntu`
 
@@ -17,7 +16,7 @@
 >> `docker exec -it $(docker ps -aqf "name=^saralpoc_saral-backend") node ./data/import-data.js --import`
 
 
-## CICD for Build and Deploy
+## Dev CICD Jobs
 
 1. Trigger below build to publish latest image to docker hub. Change Image or tag name as needed.
 
