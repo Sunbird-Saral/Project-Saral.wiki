@@ -30,7 +30,7 @@
 
 >> Open Terminal from `%BACK_END_FOLDER%` folder.
 
->> docker build . -t saral-backend:<<release tag>>
+>> `docker build . -t saral-backend:<<release tag>>`
 
 >> `docker save saral-backend:<<release tag>> | gzip > saral-backend-<<release tag>>.tar.gz`
 
