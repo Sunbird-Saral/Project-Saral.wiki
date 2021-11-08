@@ -6,22 +6,24 @@
 
 ## Saral v1.0 Android App bundling
 
-1. Open Terminal in `%FRONT_END_FOLDER%/SaralApp/android` folder
-
->>  `gradlew clean`
+1. Open `%FRONT_END_FOLDER%/SaralApp/src/configs/config.js` and update **BASE_URL** to desired backend base URL.
 
 2. Open Terminal in `%FRONT_END_FOLDER%/SaralApp/android` folder
 
->> `gradlew assembleDebug`
+>>  `gradlew clean`
 
- (OR)
+3. Open Terminal in `%FRONT_END_FOLDER%/SaralApp/android` folder
 
 >> `gradlew assembleRelease`
 
+ (OR)
 
-3. `gradlew assembleRelease -x bundleReleaseJsAndAssets`
+>> `gradlew assembleDebug`
 
-4. You can find release apk file in `Project-Saral/v1.0/frontend/SaralApp/android/app/build/outputs/apk/release` folder.
+
+4. `gradlew assembleRelease -x bundleReleaseJsAndAssets`
+
+5. You can find release apk file in `Project-Saral/v1.0/frontend/SaralApp/android/app/build/outputs/apk/release` folder.
 
 ## Generate Saral backend docker image release archive.
 
