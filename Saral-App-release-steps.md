@@ -1,4 +1,8 @@
-## Folder Structure references
+## Source Code references
+
+>> Open Terminal and clone source code `git clone https://github.com/Sunbird-Saral/Project-Saral.git` 
+
+>> Switch to tag from Project-Saral/ folder as given in release notes.  `git checkout tags/<tag_name>`
 
 >> `%FRONT_END_FOLDER% = Project-Saral/v1.0/frontend`
 
@@ -24,6 +28,7 @@
 4. `gradlew assembleRelease -x bundleReleaseJsAndAssets`
 
 5. You can find release apk file in `Project-Saral/v1.0/frontend/SaralApp/android/app/build/outputs/apk/release` folder.
+
 
 ## Generate Saral backend docker image release archive.
 
