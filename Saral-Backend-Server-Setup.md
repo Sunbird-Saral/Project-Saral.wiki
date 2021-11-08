@@ -37,6 +37,6 @@
 
 ## Server availability Check
 
-> `curl -d '{"schoolId": "up001","password": "changeit","classes": true}' -H 'Content-Type: application/json' http://saral-dev-api.anuvaad.org:3005/schools/login`
+> `curl -d '{"schoolId": "up001","password": "changeit","classes": true}' -H 'Content-Type: application/json' http://saral-xxx-api.anuvaad.org:3005/schools/login`
 
-> `curl -d '{"schoolId": "1","password": "changeit","classes": true}' -H 'Content-Type: application/json' https://saral-dev-api.anuvaad.org:3005/schools/login`
+> `curl -d '{"schoolId": "1","password": "changeit","classes": true}' -H 'Content-Type: application/json' https://saral-xxx-api.anuvaad.org:3005/schools/login`
