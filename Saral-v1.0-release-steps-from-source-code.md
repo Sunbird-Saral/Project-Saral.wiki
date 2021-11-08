@@ -30,7 +30,7 @@
 5. You can find release apk file in `Project-Saral/v1.0/frontend/SaralApp/android/app/build/outputs/apk/release` folder.
 
 
-## Generate Saral backend docker image release archive.
+## Generate Saral backend docker image release archive
 
 >> Open Terminal from `%BACKEND_FOLDER%` folder.
 
@@ -39,3 +39,9 @@
 >> `docker save saral-backend:<<release tag>> | gzip > saral-backend-<<release tag>>.tar.gz`
 
 Example for `<<release tag>>`  is `1.0.0-beta1`
+
+## Load Saral backend image from the release archive
+
+>> `docker load -i saral-backend-<<release tag>>.tar.gz`
+
+**Example**: `docker load -i saral-backend-1.0.0-beta1.tar.gz`
