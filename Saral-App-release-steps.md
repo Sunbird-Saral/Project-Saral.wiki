@@ -1,5 +1,10 @@
 ## Saral v1.0 Android App bundling
 
+>> `%FRONT_END_FOLDER% = Project-Saral/v1.0/frontend`
+
+>> `%BACK_END_FOLDER% = Project-Saral/v1.0/backend`
+
+
 1. Open Terminal in `%FRONT_END_FOLDER%/SaralApp/android` folder
 
 >>  `gradlew clean`
@@ -23,7 +28,7 @@
 
 ## Generate Saral backend docker image release archive.
 
->> Open Terminal from %BACK_END_FOLDER% folder.
+>> Open Terminal from `%BACK_END_FOLDER%` folder.
 
 >> docker build . -t saral-backend:<<release tag>>
 
