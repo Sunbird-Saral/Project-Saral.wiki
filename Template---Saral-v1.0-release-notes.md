@@ -1,13 +1,13 @@
 # <v1.0.0-beta.1> release notes
 
-This is a <beta> release for Saral v1.0.0 with the following features:
+This is a beta.1 release with the following features:
 
 - Saral SDK support
 - State-level Multi-Tenant Branding
 - Multi-Student layout support
 - Local Storage support
 - Data Import utility
-- Dynamic layouts configuration (Refer [Layout Generation and configuration)](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-App-Layout-generation-and-uploading-to-backend)
+- Layouts configuration (Refer [Layout Generation and configuration)](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-App-Layout-generation-and-uploading-to-backend)
 
 ## This release supports the below layouts :
 **Note**: Soft copies of these layouts are attached.
@@ -23,18 +23,16 @@ This is a <beta> release for Saral v1.0.0 with the following features:
 
 ## Saral Backend docker Image :
 
-**Note**: docker image is in dockerhub. This is reference backend implementation with mongodb and nodejs.
+**Note**: docker image is in docker hub. This is a reference backend implementation with MongoDB and nodejs.
 
 >> `docker pull anuvaadio/saral-backend:1.0.0-beta1`
 
-## Saral v1.0 mandatory backend APIs used by frondend App
+## Saral v1.0 mandatory backend APIs used by frontend App
 
 ```
 GET     /schools
 POST    /login
-POST    /fetchStudentsByQuery
 POST    /fetchStudentsandExamsByQuery
-GET     /getExamsByClass/{classId}
 POST    /getSavedScan
 PUT     /saveMarks
 GET     /roi/{examId}
@@ -42,7 +40,7 @@ GET     /brand
 GET     /brand/default
 ```
 
-**Note**: Other APIs listed in swagger are purely for backend maintenace, so they are optional.
+**Note**: Other APIs listed in swagger are purely for backend maintenance, so they are optional.
 
 ## Saral APK file :
 
@@ -65,7 +63,7 @@ APK file has to be built with the corresponding backend **BASE_URL**
 
 [Saral v1.0 Technology Stack](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-App-Tech-Stack)
 
-## Saral v1.0 DevOps :
+## Saral v1.0 Backend DevOps :
 
 [DevOps](https://github.com/Sunbird-Saral/Project-Saral/wiki/Project-Saral-DevOps)
 
