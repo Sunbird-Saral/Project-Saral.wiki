@@ -69,14 +69,14 @@ APK file has to be built with the corresponding backend **BASE_URL**
 
 [DevOps](https://github.com/Sunbird-Saral/Project-Saral/wiki/Project-Saral-DevOps)
 
-## Saral v1.0 Specification
+## Saral v1.0 Specification :
 
 [Specification](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-v1.0-Specifications)
 
-## Saral v1.0 Postman collection
+## Saral v1.0 Postman collection :
 
 Checkout github release tag and refer `Project-Saral/v1.0/backend/test/saral.postman_collection.json`
 
-## Saral v1.0 roi layout configuration json files.
+## Saral v1.0 roi layout configuration json files :
 
 Checkout github release tag and refer `Project-Saral/v1.0/backend/data/layout`
