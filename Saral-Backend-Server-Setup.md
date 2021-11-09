@@ -8,6 +8,8 @@
 7. `ssh user@localhost  -N -f -L 27017:saral-xxx-api.anuvaad.org:27017`
 8. Commands to upload files:
  `scp <files> ubuntu@saral-xxx-api.anuvaad.org:/home/ubuntu`
+9. Commands to download files:
+  `scp ubuntu@saral-xxx-api.anuvaad.org:/home/ubuntu <files>`
 
 ## Reload latest data into Dev Server
 
