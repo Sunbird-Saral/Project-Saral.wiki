@@ -14,15 +14,15 @@
 
 2. Open Terminal in `%FRONTEND_FOLDER%/SaralApp/android` folder
 
->>  `gradlew clean`
+>>  `./gradlew clean`
 
 3. Open Terminal in `%FRONTEND_FOLDER%/SaralApp/android` folder
 
->> `gradlew assembleRelease`
+>> `./gradlew assembleRelease`
 
  (OR)
 
->> `gradlew assembleDebug`
+>> `./gradlew assembleDebug`
 
 4. You can find release apk file in `Project-Saral/v1.0/frontend/SaralApp/android/app/build/outputs/apk/release` folder.
 
