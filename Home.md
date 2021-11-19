@@ -12,4 +12,4 @@
 10. [Project Saral DevOps](https://github.com/Sunbird-Saral/Project-Saral/wiki/Project-Saral-DevOps)
 11. [Release Guidelines](https://github.com/Sunbird-Saral/Project-Saral/wiki/Release-Guidelines)
 12. [Saral Backend Server Setup](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-Backend-Server-Setup)
-13. [Template: Saral-v1.0-release-notes](https://github.com/Sunbird-Saral/Project-Saral/wiki/Template---Saral-v1.0-release-notes)
+13. [Template: Saral v1.0 release notes](https://github.com/Sunbird-Saral/Project-Saral/wiki/Template---Saral-v1.0-release-notes)
