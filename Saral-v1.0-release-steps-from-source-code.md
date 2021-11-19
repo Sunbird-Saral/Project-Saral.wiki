@@ -67,6 +67,10 @@ MYAPP_RELEASE_KEY_PASSWORD=tarento@mis
 
 **Note:** If releasing APK file for a client/implementation, recommended creating a sub-branch(say v1.0.0-beta.1-up-apk) from release tag and modify implementation-specific Base URL.
 
+6. Open terminal from `%FRONTEND_FOLDER%/SaralApp/android` folder and execute below command to verify if apk signature.
+
+`jarsigner -verbose -verify ./app/build/outputs/apk/release/app-release.apk`
+
 ## Generate Saral backend docker image release archive
 
 >> Open Terminal from `%BACKEND_FOLDER%` folder.
