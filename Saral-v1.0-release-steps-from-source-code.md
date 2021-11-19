@@ -20,7 +20,7 @@
 
 `%FRONTEND_FOLDER%/SaralApp/android/gradle.properties`
 
->> ```
+```
 MYAPP_RELEASE_STORE_FILE=my-upload-key.keystore
 
 MYAPP_RELEASE_STORE_PASSWORD=tarento@mis
@@ -32,6 +32,7 @@ MYAPP_RELEASE_KEY_PASSWORD=tarento@mis
 
 `%FRONTEND_FOLDER%/SaralApp/android/app/build.gradle`
 
+```
     signingConfigs {
           release {
          if (project.hasProperty('MYAPP_RELEASE_STORE_FILE')) {
@@ -52,6 +53,7 @@ MYAPP_RELEASE_KEY_PASSWORD=tarento@mis
              keyPassword 'android'
          }
      }
+```
 
 4. Open Terminal in `%FRONTEND_FOLDER%/SaralApp/android` folder
 
