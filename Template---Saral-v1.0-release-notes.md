@@ -1,4 +1,4 @@
-# <v1.0.0-beta.1> release notes
+# v1.0.0-beta.1 Release Notes
 
 This is a beta.1 release with the following features:
 
@@ -30,14 +30,14 @@ This is a beta.1 release with the following features:
 ## Saral v1.0 mandatory backend APIs used by frontend App
 
 ```
-GET     /schools
-POST    /login
-POST    /fetchStudentsandExamsByQuery
-POST    /getSavedScan
-PUT     /saveMarks
-GET     /roi/{examId}
-GET     /brand
-GET     /brand/default
+GET  /schools
+POST /schools/login
+POST /fetchStudentsandExamsByQuery
+POST /getSavedScan
+PUT  /saveMarks
+GET  /roi/{examId}
+GET  /brand
+GET  /brand/default
 ```
 
 **Note**: Other APIs listed in swagger are purely for backend maintenance, so they are optional.
