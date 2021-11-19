@@ -16,7 +16,44 @@
 
 >>  `./gradlew clean`
 
-3. Open Terminal in `%FRONTEND_FOLDER%/SaralApp/android` folder
+3. APK Signing can be enabled using the below Gradle files.
+
+`%FRONTEND_FOLDER%/SaralApp/android/gradle.properties`
+
+>> ```
+MYAPP_RELEASE_STORE_FILE=my-upload-key.keystore
+
+MYAPP_RELEASE_STORE_PASSWORD=tarento@mis
+
+MYAPP_RELEASE_KEY_ALIAS=hwrecog-key-alias
+
+MYAPP_RELEASE_KEY_PASSWORD=tarento@mis
+```
+
+`%FRONTEND_FOLDER%/SaralApp/android/app/build.gradle`
+
+    signingConfigs {
+          release {
+         if (project.hasProperty('MYAPP_RELEASE_STORE_FILE')) {
+            storeFile file(MYAPP_RELEASE_STORE_FILE)
+             storePassword MYAPP_RELEASE_STORE_PASSWORD
+             keyAlias MYAPP_RELEASE_KEY_ALIAS
+             keyPassword MYAPP_RELEASE_KEY_PASSWORD
+
+             // Optional, specify signing versions used
+               v1SigningEnabled true
+               v2SigningEnabled true
+         }
+     }
+         debug {
+             storeFile file('debug.keystore')
+             storePassword 'android'
+             keyAlias 'androiddebugkey'
+             keyPassword 'android'
+         }
+     }
+
+4. Open Terminal in `%FRONTEND_FOLDER%/SaralApp/android` folder
 
 >> `./gradlew assembleRelease`
 
@@ -24,7 +61,7 @@
 
 >> `./gradlew assembleDebug`
 
-4. You can find release apk file in `Project-Saral/v1.0/frontend/SaralApp/android/app/build/outputs/apk/release` folder.
+5. You can find release apk file in `Project-Saral/v1.0/frontend/SaralApp/android/app/build/outputs/apk/release` folder.
 
 **Note:** If releasing APK file for a client/implementation, recommended creating a sub-branch(say v1.0.0-beta.1-up-apk) from release tag and modify implementation-specific Base URL.
 
