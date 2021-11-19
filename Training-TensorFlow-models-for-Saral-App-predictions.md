@@ -1,1 +1,1 @@
-[Handwritten-Digit-Recognition](https://github.com/saininaresh4435/Handwritten-Digit-Recognition)
+[Handwritten Digit Recognition Playbook](https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/models/v1.0/README.md)
