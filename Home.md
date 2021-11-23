@@ -14,3 +14,4 @@
 12. [Saral Backend Server Setup](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-Backend-Server-Setup)
 13. [Template: Saral v1.0 release notes](https://github.com/Sunbird-Saral/Project-Saral/wiki/Template---Saral-v1.0-release-notes)
 14. [Saral App v1.0 Training Data Capture](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-App-v1.0-Training-Data-Capture)
+15. [Saral App Scanning guidelines](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-App-Scanning-guidelines)
