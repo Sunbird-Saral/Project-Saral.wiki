@@ -32,6 +32,8 @@ MYAPP_RELEASE_KEY_PASSWORD=tarento@mis
 ```
 
 >>`%FRONTEND_FOLDER%/SaralApp/android/app/build.gradle`
+  
+Note: Make sure `signingConfig signingConfigs.release` line is uncommented.
 
 ```
     signingConfigs {
@@ -54,6 +56,19 @@ MYAPP_RELEASE_KEY_PASSWORD=tarento@mis
              keyPassword 'android'
          }
      }
+
+    buildTypes {
+        debug {
+            signingConfig signingConfigs.release
+        }
+        release {
+            signingConfig signingConfigs.release
+            debug {
+                debuggable true
+            }
+        }
+    }
+
 ```
 
 4. Open Terminal in `%FRONTEND_FOLDER%/SaralApp/android` folder
