@@ -16,9 +16,10 @@
 
 >>  `./gradlew clean`
 
-3. APK Signing can be enabled using the below Gradle files.
+3. APK Signing can be enabled using the below Gradle files. 
+   Make sure the Keystore file is to be used for signing placed in `FRONTEND_FOLDER%/SaralApp/android/app` folder.
 
-`%FRONTEND_FOLDER%/SaralApp/android/gradle.properties`
+>>`%FRONTEND_FOLDER%/SaralApp/android/gradle.properties`
 
 ```
 MYAPP_RELEASE_STORE_FILE=my-upload-key.keystore
@@ -30,7 +31,7 @@ MYAPP_RELEASE_KEY_ALIAS=hwrecog-key-alias
 MYAPP_RELEASE_KEY_PASSWORD=tarento@mis
 ```
 
-`%FRONTEND_FOLDER%/SaralApp/android/app/build.gradle`
+>>`%FRONTEND_FOLDER%/SaralApp/android/app/build.gradle`
 
 ```
     signingConfigs {
