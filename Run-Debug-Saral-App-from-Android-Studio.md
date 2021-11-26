@@ -4,7 +4,16 @@
 
 >> Change Directory to `Project-Saral/` folder and switch to release tag as per release notes. `git checkout tags/<tag_name>`
 
->> `%FRONTEND_FOLDER% = Project-Saral/v1.0/frontend`
+>> `%FRONTEND_FOLDER% or $FRONTEND_FOLDER = Project-Saral/v1.0/frontend`
 
->> `%BACKEND_FOLDER% = Project-Saral/v1.0/backend`
+>> `%BACKEND_FOLDER% or $BACKEND_FOLDER = Project-Saral/v1.0/backend`
 
+Make sure [Developer Environment Setup](https://github.com/Sunbird-Saral/Project-Saral/wiki/Developer-Environment-Setup) is done.
+
+1. Open $FRONTEND_FOLDER/SaralApp/android folder from Android Studio.
+
+2. Run `react-native start` command from Terminal in `$FRONTEND_FOLDER/SaralApp` directory.
+
+3. Run `adb reverse tcp:8081 tcp:8081` from another terminal
+
+4. Now click on `Run` or `Debug` button from Android studio. 
