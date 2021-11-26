@@ -8,7 +8,7 @@
 
 >> `%BACKEND_FOLDER% = Project-Saral/v1.0/backend`
 
-## Saral v1.0 Android App bundling
+## Saral v1.0 Android App bundling/Packaging
 
 1. Follow Frontend Setup steps @ [Developer Environment Setup](https://github.com/Sunbird-Saral/Project-Saral/wiki/Developer-Environment-Setup)
 
