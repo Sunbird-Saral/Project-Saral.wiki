@@ -16,4 +16,6 @@ Make sure [Developer Environment Setup](https://github.com/Sunbird-Saral/Project
 
 3. Run `adb reverse tcp:8081 tcp:8081` from another terminal
 
-4. Now click on `Run` or `Debug` button from Android studio. 
+4. Now click on the `Run` or `Debug` button from Android studio. 
+
+5. When you are debugging, have debug breakpoints in android code as needed for troubleshooting.
