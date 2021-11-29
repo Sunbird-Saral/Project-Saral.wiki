@@ -10,7 +10,7 @@
 
 Make sure [Developer Environment Setup](https://github.com/Sunbird-Saral/Project-Saral/wiki/Developer-Environment-Setup) is done.
 
-1. Open $FRONTEND_FOLDER/SaralApp/android folder from Android Studio.
+1. Open `$FRONTEND_FOLDER/SaralApp/android folder` from Android Studio.
 
 2. Run `react-native start` command from Terminal in `$FRONTEND_FOLDER/SaralApp` directory.
 
