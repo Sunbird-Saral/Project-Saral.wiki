@@ -70,8 +70,9 @@ Note: Make sure `signingConfig signingConfigs.release` line is uncommented.
     }
 
 ```
+4. Update `google-services.json` file in `%FRONTEND_FOLDER%/SaralApp/android/app` folder.
 
-4. Open Terminal in `%FRONTEND_FOLDER%/SaralApp/android` folder
+5. Open Terminal in `%FRONTEND_FOLDER%/SaralApp/android` folder
 
 >> `./gradlew assembleRelease`
 
@@ -79,11 +80,11 @@ Note: Make sure `signingConfig signingConfigs.release` line is uncommented.
 
 >> `./gradlew assembleDebug`
 
-5. You can find release apk file in `Project-Saral/v1.0/frontend/SaralApp/android/app/build/outputs/apk/release` folder.
+6. You can find release apk file in `Project-Saral/v1.0/frontend/SaralApp/android/app/build/outputs/apk/release` folder.
 
 **Note:** If releasing APK file for a client/implementation, recommended creating a sub-branch(say v1.0.0-beta.1-up-apk) from release tag and modify implementation-specific Base URL.
 
-6. Open terminal from `%FRONTEND_FOLDER%/SaralApp/android` folder and execute the below command to verify if apk signature.
+7. Open terminal from `%FRONTEND_FOLDER%/SaralApp/android` folder and execute the below command to verify if apk signature.
 
 `jarsigner -verbose -verify ./app/build/outputs/apk/release/app-release.apk`
 
