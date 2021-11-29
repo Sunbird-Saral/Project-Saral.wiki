@@ -15,4 +15,4 @@
 13. [Template: Saral v1.0 release notes](https://github.com/Sunbird-Saral/Project-Saral/wiki/Template---Saral-v1.0-release-notes)
 14. [Saral App v1.0 Training Data Capture](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-App-v1.0-Training-Data-Capture)
 15. [Saral App Scanning guidelines](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-App-Scanning-guidelines)
-16. [Run/Debug Saral App from Android Studio](https://github.com/Sunbird-Saral/Project-Saral/wiki/Run-Debug-Saral-App-from-Android-Studio)
+16. [Run/Debug Saral App from Android Studio](https://github.com/Sunbird-Saral/Project-Saral/wiki/Run-or-Debug-Saral-App-from-Android-Studio)
