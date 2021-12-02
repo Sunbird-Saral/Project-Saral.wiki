@@ -1,4 +1,4 @@
-# **Welcome to the Project-Saral wiki!**
+# **Welcome to the Project-Saral Playbook!**
 
 1. [Developer Environment Setup](https://github.com/Sunbird-Saral/Project-Saral/wiki/Developer-Environment-Setup)
 2. [Saral App Architecture](https://github.com/Sunbird-Saral/Project-Saral/wiki/Saral-App-Architecture)
