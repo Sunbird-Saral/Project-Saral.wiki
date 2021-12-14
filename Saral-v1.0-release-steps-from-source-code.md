@@ -89,7 +89,7 @@ Note: Make sure `signingConfig signingConfigs.release` line is uncommented.
 `jarsigner -verbose -verify ./app/build/outputs/apk/release/app-release.apk`
 
 
-## How do I create a self-Signed certificate for an Android App?
+## How do I create a self-signed certificate to sign Android App APK ?
 
 1. Make sure java is installed and $JAVA_HOME/bin is in the system $PATH
 
