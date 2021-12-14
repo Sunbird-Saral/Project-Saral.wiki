@@ -1,4 +1,4 @@
-1. Create a firebase account and download the corresponding `google-services.json`
+1. Create a firebase account and download the corresponding `google-services.json` for each implementation.
 
 2. Place downloaded `google-services.json` into `%FRONTEND_FOLDER%/SaralApp/android/app` folder.
 
