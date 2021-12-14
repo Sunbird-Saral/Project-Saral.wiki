@@ -88,6 +88,21 @@ Note: Make sure `signingConfig signingConfigs.release` line is uncommented.
 
 `jarsigner -verbose -verify ./app/build/outputs/apk/release/app-release.apk`
 
+
+## How do I create a self-Signed certificate for an Android App?
+
+1. Make sure java is installed and $JAVA_HOME/bin is in the system $PATH
+
+2. Open Terminal in the folder where self-signed certificate to be generated and execute below command.
+   `keytool -genkey -v -keystore <keystore filename> -alias <alias name> -keyalg RSA -storetype PKCS12 -keysize <size> -validity <validity in days>`
+
+Example:
+  `keytool -genkey -v -keystore saral-release.keystore -alias odisha-saral-app -keyalg RSA -storetype PKCS12 -keysize 2048 -validity 10000`
+
+3. set of questions like Keystore password, first name, last name, organisational unit, organisation, City/Locality, state, country code will be asked. please enter all these details in order to generate Keystore file. 
+
+4. On successful execution of above keytool command generates Keystore file in current directory.
+
 ## Sign already generated APK file with private Key
 
 Execute below command from terminal:
