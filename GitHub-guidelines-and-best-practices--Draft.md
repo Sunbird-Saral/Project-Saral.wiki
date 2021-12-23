@@ -2,7 +2,7 @@
 
 2. Based on Project if the team have admin access, block direct commit and push permissions to **long-lived branches**. This will help in enforcing Pull Request and review process.
 
-3. Teams should always create a feature/ or bug/ sub-branches from **long-lived branches** to work on features or bug fixes. Also during their unit testing, developers need to ensure the latest code from long-lived branches are pulled from time to time and merged with their changes.
+3. Teams should always create a **feature/** or **bugfix/** sub-branches from **long-lived branches** to work on features or bug fixes. Also during their unit testing, developers need to ensure the latest code from long-lived branches are pulled from time to time and merged with their changes.
 
 4. Once the feature or bugfix is unit tested, raise a PR(Pull Request) to long-lived branches(eg. main, develop, master) for review.
 
@@ -13,7 +13,7 @@
 
 6. Reviewer needs to do peer review and testing if possible to double-check the code quality and fitment before approving and merging code to **long-lived branches**.
 
-7. Once the PR(Pull Request) gets merged from a feature/ or bugfix/ branch to **long-lived branches**, make sure feature/ or bugfix/ are deleted.
+7. Once the PR(Pull Request) gets merged from a **feature/** or **bugfix/** branch to **long-lived branches**, make sure feature/ or bugfix/ are deleted.
 
 8. Once a set of features are bugfixes are regression tested on a long-lived branch say **develop/**, make sure a release is cut and a tag is created for the same. This help in having milestone code bases for future reference and maintenance for a given release.
 
