@@ -1,6 +1,6 @@
 1. Make sure **long-lived branches** (eg. main, develop, master) in git repo are identified. These are the branches where established and quality checked source code is maintained.
 
-2. Based on Project if the team have admin access, block direct commit and push permissions to **long-lived branches**. This will help in enforcing Pull Request and review process.
+2. Based on Project if the team have admin access, block direct commit and push permissions to **long-lived branches**. This will help in enforcing Pull Request and review process. This will minimize potential code overwrites/conflicts.
 
 3. Teams should always create a **feature/** or **bugfix/** sub-branches from **long-lived branches** to work on features or bug fixes. Also during their unit testing, developers need to ensure the latest code from long-lived branches are pulled from time to time and merged with their changes.
 
