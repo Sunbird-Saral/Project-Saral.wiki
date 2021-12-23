@@ -11,4 +11,10 @@
    * Any security risks with the coding
    * Does the code meet functional and non-functional requirements
 
-6.
+6. Reviewer needs to do peer review and testing if possible to double-check the code quality and fitment before approving and merging code to **long-lived branches**.
+
+7. Once the PR(Pull Request) gets merged from a feature/ or bugfix/ branch to **long-lived branches**, make sure feature/ or bugfix/ are deleted.
+
+8. Once a set of features are bugfixes are regression tested on a long-lived branch say **develop/**, make sure a release is cut and a tag is created for the same. This help in having milestone code bases for future reference and maintenance for a given release.
+
+9. 
