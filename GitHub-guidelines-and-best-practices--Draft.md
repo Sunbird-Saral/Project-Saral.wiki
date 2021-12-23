@@ -6,7 +6,7 @@
 
 4. Once the feature or bugfix is unit tested, raise a PR(Pull Request) to long-lived branches(eg. main, develop, master) for review.
 
-5. Reviewer or tester to whom the PR(Pull Request) is assigned needs to validate the following. In future, we can also plan to automate some of these steps using tools like [www.sonarqube](https://www.sonarqube.org/)
+5. Reviewer or tester to whom the PR(Pull Request) is assigned needs to validate the following. In future, we can also plan to automate some of these steps using tools like [sonarqube](https://www.sonarqube.org/)
    * Coding standards are followed.
    * Any security risks with the coding
    * Does the code meet functional and non-functional requirements
