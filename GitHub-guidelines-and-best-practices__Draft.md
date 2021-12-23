@@ -15,6 +15,6 @@
 
 7. Once the PR(Pull Request) gets merged from a **feature/** or **bugfix/** branch to **long-lived branches**, make sure feature/ or bugfix/ are deleted.
 
-8. Once a set of features are bugfixes are regression tested on a long-lived branch say **develop/**, make sure a release is cut and a tag is created for the same. This help in having milestone code bases for future reference and maintenance for a given release.
+8. Once a set of features are bugfixes are regression tested on a long-lived branch say **develop/**, make sure a release is cut and a tag is created for the same. This helps in having milestone code bases for future reference and maintenance for a given release.
 
-9. 
+9. For a project milestone releases, fill in details of the release and attach related artefacts that are not maintained in the GitHub (eg. binary files , documents etc.) in Assets section if GitHub release. Refer [Sunbird-Saral Beta4 release notes](https://github.com/Sunbird-Saral/Project-Saral/releases/tag/v1.0.0-beta.4) 
