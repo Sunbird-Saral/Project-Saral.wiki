@@ -1,3 +1,6 @@
+![Git Branching Strategy](https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/images/Git%20Guidelines.jpg)
+
+
 1. Make sure **long-lived branches** (eg. main, develop, master) in git repo are identified. These are the branches where established and quality checked source code is maintained.
 
 2. Based on Project if the team have admin access, block direct commit and push permissions to **long-lived branches**. This will help in enforcing Pull Request and review process. This will minimize potential code overwrites/conflicts.
