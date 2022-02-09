@@ -12,14 +12,23 @@ autoSync property is a boolean type of property if it's is true then Auto Sync p
 when we hit (/schools/login) login API and if we get autoSync field as true then Auto Sync process will execute .
 
 {
+
     "school" : {
+
         "storeTrainingData" : true,
+
         "name" : "Dummy school 4",
+
         "schoolId" : "u002",
+
         "state" : "up",
+
         "autoSynch" : true,
+
         "autoSynchFrequency" : 9000
+
     }
+
 }
 
 when we hit (/schools/login) login API and if we get autoSync field as false then Auto Sync processs won't execute .
