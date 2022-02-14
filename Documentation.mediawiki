@@ -113,8 +113,7 @@ i) minWidth: Minimum width of layout .
 
 ii) minHeight: Minium height of layout .
 
-iii) detectionRadius:-  12 is the default value for radius . Radius helps to detect the layout much faster .
-
+iii) detectionRadius:- Detection Radius helps in improving accuracy of detecting correct layout area by checking dark circles radius. 12 is the default value for radius .
 
 
 
