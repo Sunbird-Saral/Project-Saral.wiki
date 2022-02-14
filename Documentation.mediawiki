@@ -95,4 +95,26 @@ It's basically a timer which is used to trigger autosync feature once the timer 
 }
 ```
 
+Layout Detection Config
+
+Layout detection config is used for table detection of layout to be made more accurate. Earlier app allows to draw a polygon with other dots or circles and scan predictions going wrong . Now when table detection of layout is not proper then red alert message "Please focus the camera by moving up or down" is coming and not allowing it to scan until it focus to 4 black dots of layout .
+
+example: 
+```javascript
+
+     "threshold": {
+            "minWidth" : 416,
+            "minHeight": 289,
+            "detectionRadius":12
+        }
+```
+
+i) minWidth: Minimum width of layout .
+
+ii) minHeight: Minium height of layout .
+
+iii) detectionRadius:-  12 is the default value for radius . Radius helps to detect the layout much faster .
+
+
+
 
