@@ -20,6 +20,6 @@
 
 8. Once a set of features are bugfixes are regression tested on a long-lived branch say **develop/**, make sure a release is cut and a tag is created for the same by raising Pull Request(PR) to **main**. This helps in having milestone code bases for future reference and maintenance for a given release.
 
-9. For project milestone releases, fill in details of the release and attach related artefacts that are not maintained in GitHub (eg. binary files, documents etc.) in the Assets section of the GitHub release. Refer [Sunbird-Saral v1.5.0 release notes](https://github.com/Sunbird-Saral/Project-Saral/releases/tag/v1.5.0) 
+9. For project milestone releases, Use `<repo_base_url>/releases/new` (for example [https://github.com/Sunbird-Saral/Project-Saral/releases/new](https://github.com/Sunbird-Saral/Project-Saral/releases/new) to create release tag and fill in details of the release notes and attach related artefacts that are not maintained in GitHub (eg. binary files, documents etc.) in the Assets section of the GitHub release. Refer [Sunbird-Saral v1.5.0 release notes](https://github.com/Sunbird-Saral/Project-Saral/releases/tag/v1.5.0). 
 
 10. For any maintenance on a given release, create maintenance branches from release tags with naming convention **<release version>_<client/impl name>_maint**. This can be used for implementation and release specific maintenance. Example: **v1.5.0_odisha_maint**
