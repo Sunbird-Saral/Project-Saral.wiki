@@ -23,5 +23,3 @@
 9. For project milestone releases, fill in details of the release and attach related artefacts that are not maintained in GitHub (eg. binary files, documents etc.) in the Assets section if GitHub release. Refer [Sunbird-Saral Beta4 release notes](https://github.com/Sunbird-Saral/Project-Saral/releases/tag/v1.0.0-beta.4) 
 
 10. For any maintenance on a given release , create maintenance branches from release tags with naming convention **<release version>_<client/impl name>_maint**. This can be used for implementation and release specific maintenance. Example: **v1.0.0_odisha_maint**
-
-Refer [Git Branching model](https://nvie.com/posts/a-successful-git-branching-model/)
