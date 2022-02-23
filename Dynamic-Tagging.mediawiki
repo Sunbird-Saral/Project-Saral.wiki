@@ -1,8 +1,8 @@
-Saral App supports dynamic tagging feature. This feature is able to tag each question with learning objectives .
+Saral App supports dynamic tagging feature. This feature is able to tag each question with learning objectives.
 
-tags property is a boolean type of property if it's is true then dynamic tagging process will be execute else it won't be execute .
+tags property is a boolean type of property if it's is true then the dynamic tagging process will be executed else it won't be executed.
 
-when we hit (/schools/login) login API and if we get tags field as true then dynamic tagging process will execute .
+when we hit (/schools/login) login API and if we get tags field as true then dynamic tagging process will be enabled.
 
   "school": {
         "storeTrainingData": true,
