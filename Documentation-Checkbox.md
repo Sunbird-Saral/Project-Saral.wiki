@@ -3,4 +3,6 @@ Saral App supports skip feature for multistudent layout. With the skip feature, 
 ### CHECKBOX AUTO SELECT
 ***
 ### how does it work ?
-Auto select checkbox This feature is used when student id has '00000000' or manually user fills '00000000'
+Auto-select skip button for unfilled student records on the layout sheet.
+
+This feature is used when student id records has 0
