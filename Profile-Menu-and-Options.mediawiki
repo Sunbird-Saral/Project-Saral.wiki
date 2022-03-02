@@ -1,0 +1,36 @@
+Saral App  has a profile feature and it has several menu option which is listed in below :
+
+1) Support
+
+2) Logout
+
+3) About
+
+4) Help
+
+<u><h3>Support : </h3></u>
+Saral App we have Support Feature that store error of Api failure in your mobile's local storage.
+whenever you got such type of error like "Something Went wrong" u can share this Api failure report to support team by clicking
+on Support menu.
+
+<u><h3>Logout : </h3></u>
+Saral App we have Logout Feature that feature Log out the user from the app whenever user click on the logout options.
+Whatever student data and marks have been saved in local storage by the user once the user click on that menu It will be removed from the local storage And student marks data will be saved in db.
+
+<u><h3>About : </h3></u>
+In Saral App we have provide the whole Information of the app into About menu. Whenever user click on about menu there will be a dialogue box which is consist of below options.
+
+<strong>a. About</strong>
+
+Sunbird Saral is a OCR plus mobile application to physitize data from physical layout
+
+<strong>b. Documentaion</strong>
+
+It has a link which navigate the user to web page of Subird Saral 
+
+<strong>c. Release Version</strong>
+
+It has release version of saral app and it consist of link which navigate to user to the Release Page
+
+<u><h3>Help : </h3></u>
+Saral App has the help feature and it has link which navigate the user to web page of Saral app feature. It feature help the user to understand the all feature which is exist in the app and how it's works
