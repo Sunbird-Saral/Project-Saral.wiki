@@ -3,5 +3,5 @@
 3. Always attach all the layouts in the release .
 4. Swagger documentation and postman collection should always be updated .
 5. When we add any new layout always add generated rois in data/layout folder .
-6. Whenever new release it cut always test it with earlier releases also . Any new update will not break previous releases . 
+6. Whenever new release is cut test Backwards Compatibility with old version backend APIs. Any new update will not break previous releases . 
 7. Always create release tag from main branch .
