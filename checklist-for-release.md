@@ -1,0 +1,6 @@
+1. In profile menu about icon will always contain the latest version of app .
+2. When we prepare release notes always attached unsigned apk with it and that apk BASE_URL should be 'TO_BE_REPLACED' . 
+3. Always attach all the layouts in the release .
+4. Swagger documentation and postman collection should always be updated .
+5. When we add any new layout always add generated rois in data/layout folder .
+6. Whenever new release it cut always test it with earlier releases also . Any new update will not break previous releases . 
