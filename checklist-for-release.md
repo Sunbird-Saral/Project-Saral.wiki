@@ -1,4 +1,4 @@
-1. In profile menu about icon will always contain the latest version of app .
+1. In profile menu of the App, About menu should always show the current release version of the App . 
 2. When we prepare release notes always attached unsigned apk with it and that apk BASE_URL should be 'TO_BE_REPLACED' . 
 3. Always attach all the layouts in the release .
 4. Swagger documentation and postman collection should always be updated .
