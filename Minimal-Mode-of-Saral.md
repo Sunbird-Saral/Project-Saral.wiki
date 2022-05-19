@@ -14,8 +14,9 @@ Once we login there will be a sunbird branding logo image .
 ![image](https://user-images.githubusercontent.com/90024951/169033096-34474110-898d-474e-a75f-254e0bca39c3.png) <br/>
 
 **Scan Count**: Scan count contains the count of data which is stored in local storage . <br/>
+![image](https://user-images.githubusercontent.com/90024951/169039931-63f27468-a626-4b22-a8a1-b46ead5fde29.png) <br/>
 ![image](https://user-images.githubusercontent.com/90024951/169036029-f4e949d3-890a-4530-93e2-6e77ca7e2e08.png) <br/>
-![image](https://user-images.githubusercontent.com/90024951/169039931-63f27468-a626-4b22-a8a1-b46ead5fde29.png)
+
 
 
 **Save Count**: Saved count contains the count of data which is stored in backend . <br/>
@@ -32,11 +33,7 @@ Once we login there will be a sunbird branding logo image .
 **Logout** : User logout functionality where user data gets synced up with backend and removes user data from the device.<br/>
 **Support** : Saral App keep tracks of failure logs and can be shared with support team using this feature. 
 
-**SHARE APP DATA **: This feature is useful to troubleshoot issues with Saral App captured data and backend sync-up issues. Users can share this info with the support team directly for troubleshooting issues.
-This feature is a quick way to share the AI/ML training data with the support team from the field to help improve accuracy with handwritten digits predictions.
-This feature is available from v1.0.0-beta.4 release and above. <br/>
+**SHARE APP DATA **: This feature is useful to troubleshoot issues with Saral App captured data and backend sync-up issues. <br/>
 ![image](https://user-images.githubusercontent.com/90024951/169042804-a2606835-1d81-4262-a900-215954a9a167.png) <br/>
-![image](https://user-images.githubusercontent.com/90024951/169036987-a5b71372-e185-4da1-9d03-65ebe935bb29.png) <br/>
-![image](https://user-images.githubusercontent.com/90024951/169037176-00a100fc-8fba-4b30-b404-5f8867b841b6.png) <br/>
 ![image](https://user-images.githubusercontent.com/90024951/169042579-d8fccdd1-16b4-42dd-abee-e6913f8c29bd.png)
 
