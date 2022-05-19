@@ -26,8 +26,6 @@ For non-academic use cases we don't have class ,section , exam and absent/presen
 **PROFILE MENU**: Saral App has profile menu feature and it has below menu options. This feature is available from `v1.5.0` release.
 ![image](https://user-images.githubusercontent.com/90024951/169035007-604c7b44-6c0c-409b-ace8-1525fcaaad4b.png) <br/>
 
-**SHARE APP DATA **: This feature is useful to troubleshoot issues with Saral App captured data and backend sync-up issues. Users can share this info with the support team directly for troubleshooting issues.
-This feature is a quick way to share the AI/ML training data with the support team from the field to help improve accuracy with handwritten digits predictions.
-This feature is available from v1.0.0-beta.4 release and above. <br/>
+**SHARE APP DATA **: This feature is useful to troubleshoot issues with Saral App captured data and backend sync-up issues. Users can share this info with the support team directly for troubleshooting issues.<br/>
 ![image](https://user-images.githubusercontent.com/90024951/169042804-a2606835-1d81-4262-a900-215954a9a167.png) <br/>
 
