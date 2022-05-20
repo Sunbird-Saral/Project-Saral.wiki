@@ -53,6 +53,7 @@ open control pannel => System and Security => System => Advance System Variable 
 Appium is the package manager of node [npm](https://www.npmjs.com/)
 
 so for install appium open command prompt terminal and run ~ npm install -g appium 
+appium version 1.22.3
 
 
 > Install Eclipse Editor [Download](https://www.eclipse.org/downloads/packages/release/2022-03/r/eclipse-ide-java-developers)
@@ -61,5 +62,5 @@ so for install appium open command prompt terminal and run ~ npm install -g appi
 
 Please note Appium recently released  Java Client Versions 8.0.0 which has  many open issues and there is no accurate documentation released for depreciated classes.
 
-As of now Stable Appium version where globally in use is 7.6.0 (Prior stable release of 8.0 version)
+As of now Stable Appium Java Client version where globally in use is 7.6.0 (Prior stable release of 8.0 version)
 
