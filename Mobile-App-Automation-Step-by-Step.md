@@ -26,7 +26,8 @@
  ### Step by Step Instruction for Appium Configuration in Window
  
 > Download Java
-[Download](https://www.oracle.com/java/technologies/downloads/)
+OpenJDK 11
+[Download](https://www.oracle.com/java/technologies/downloads/#java11)
 
 download stable version of java. after installation completed set system variable path
 
