@@ -57,3 +57,9 @@ so for install appium open command prompt terminal and run ~ npm install -g appi
 
 > Install Eclipse Editor [Download](https://www.eclipse.org/downloads/packages/release/2022-03/r/eclipse-ide-java-developers)
 
+## Important Note on Appium Versions
+
+Please note Appium recently released  Java Client Versions 8.0.0 which has  many open issues and there is no accurate documentation released for depreciated classes.
+
+As of now Stable Appium version where globally in use is 7.6.0 (Prior stable release of 8.0 version)
+
