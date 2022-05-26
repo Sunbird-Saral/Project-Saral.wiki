@@ -1,7 +1,8 @@
 # MINIMAL MODE
 For non-academic use cases we don't have class ,section , exam and absent/present hierarchy for those cases we have minimal mode . With minimal setup user will be able to scan the data. In backend we have **isMinimalMode** flag when this flag is true then only we will be in minimal mode . Roi for minimal mode will have class and subject as 0 .
 
-**EXAMPLE** <br/>
+**ROI EXAMPLE ** 
+  <br/>
   {<br/>
         "subject": "0", ,<br/>
         "classId": "0", <br/>
