@@ -1,17 +1,28 @@
 # MINIMAL MODE
 For non-academic use cases we don't have class ,section , exam and absent/present hierarchy for those cases we have minimal mode . With minimal setup user will be able to scan the data. In backend we have **isMinimalMode** flag when this flag is true then only we will be in minimal mode . Roi for minimal mode will have class and subject as 0 .
 
-**ROI EXAMPLE ** 
-For minimal mode ROI is saved in db .
-  <br/>
-  {<br/>
-        "subject": "0", ,<br/>
-        "classId": "0", <br/>
-        "type": "water level", <br/>
-        "roi": {},<br/>
-        "state": "mp", <br/>
-        "roiId": "27" <br/>
+**ROI EXAMPLE **<br/>
+For minimal mode ROI is saved in db . <br/>
+URL: $BASEURL/roi/:examId <br/>
+{<br/>
+  _id: 6295fd95f17ecc17a868c284, <br/>
+  subject: '0', <br/>
+  classId: '0', <br/>
+  type: 'water level',<br/>
+  roi: {<br/>
+    layout: {<br/>
+      version: '1.0',<br/>
+      name: 'ANY1S30QMULTICHOICE Exam Sheet Form',<br/>
+      threshold: [Object],<br/>
+      cells: [Array]<br/>
     }<br/>
+  },<br/>
+  state: 'mp',<br/>
+  roiId: '27',<br/>
+  createdAt: 2022-05-31T11:35:49.135Z,<br/>
+  updatedAt: 2022-05-31T11:35:49.135Z,<br/>
+  __v: 0<br/>
+}
 
 **SCAN SCREEN PAGE**:  In minimal mode after sunbird branding logo we will directly land to scan screen page . Scan screen page will contain ROI type, scan and saved count details . If we will not select any layout from dropdown it will not allow you to scan the sheet and will not show any value in scan and saved count . Save all scan button is used to save the scan data into backend .
 
