@@ -61,7 +61,8 @@ https://jupyter.org/
 * Successful backend local deployment should show Server is up on port 3000
 
 # Swagger Documentation URL #
-   [Saral frontend Swagger](https://<domain/host>/api-docs/saral/frontend/)
+   [https://<domain/host>/api-docs/saral/frontend/](https://<domain/host>/api-docs/saral/frontend/)
+   [https://saral-dev-api.anuvaad.org/api-docs/saral/maintenance/](https://saral-dev-api.anuvaad.org/api-docs/saral/maintenance/)
    
 # Backend DevOps #
 
