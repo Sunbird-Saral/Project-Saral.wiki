@@ -92,6 +92,8 @@ It's basically a timer which is used to trigger autosync feature once the timer 
 }
 }
 ```
+3. autoSyncBatchSize
+It indicates the count of students after which autoSync process will execute . If autoSyncBatchSize field is not present in backend then by default it will be 10 .
 
 Layout Detection Config
 
