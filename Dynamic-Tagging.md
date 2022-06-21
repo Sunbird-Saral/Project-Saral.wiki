@@ -14,6 +14,11 @@ when we hit (/schools/login) login API and if we get tags field as true then dyn
         "tags": true
     }
 
+![image](https://user-images.githubusercontent.com/90024951/174754379-5cdd1abf-79c4-4fc6-9c5f-d8ca10704e11.png)
+![image](https://user-images.githubusercontent.com/90024951/174744257-1095f023-5f1c-4849-a659-73f89feac9a0.png)
+
+We can add ,delete tags and attach to each questions .
+
 when we hit (/schools/login) login API and if we get tags field as false then dynamic tagging processs won't execute.
 
   "school": {
@@ -54,6 +59,3 @@ Tags contain two fields .
     "schoolId": "u002"
   }
 
-![image](https://user-images.githubusercontent.com/90024951/174744549-baf76d64-a38c-49ad-baee-aa53e6907d1a.png)
-
-![image](https://user-images.githubusercontent.com/90024951/174744257-1095f023-5f1c-4849-a659-73f89feac9a0.png)
