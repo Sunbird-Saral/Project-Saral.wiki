@@ -16,4 +16,4 @@
 |10student_10question|https://drive.google.com/file/d/148ktRqDY1_cJHUTx2HQNjJEUkdRnr-k5/view?usp=sharing|https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/v1.0/backend/data/layout/any_10s_10q.json|a001|tarento@123|3|A|Hindi
 |10student_10question_7d|https://drive.google.com/file/d/1RfJ3mm_G4DvLqq0Vp-2Q0IUbKAsg_ijU/view?usp=sharing|https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/v1.0/backend/data/layout/ANY_10S_10Q_7D.json|a001|tarento@123|4|A|Hindi
 |30Q_school_evaluation|https://drive.google.com/file/d/1gOOqhpG3HcqSREg355ZU3oPdr8PWPHrz/view?usp=sharing|https://github.com/Sunbird-Saral/Project-Saral/blob/cfc6bbbcb575fc7442e35ac371a7147a467a673a/v1.0/backend/data/layout/ANY_1S_30QMCQ_School_evaluation.json|m001|tarento@123|-|-|school evaluation
-|any_10student_10q_omr(book distribution)|https://drive.google.com/file/d/1DFDd4ssXJEvOvgIqEuERx9m4nxR1fzIl/view?usp=sharing|09670702901|tarento@123|4|B|book-distribution
+|any_10student_10q_omr(book distribution)|https://drive.google.com/file/d/1DFDd4ssXJEvOvgIqEuERx9m4nxR1fzIl/view?usp=sharing||09670702901|tarento@123|4|B|book-distribution
