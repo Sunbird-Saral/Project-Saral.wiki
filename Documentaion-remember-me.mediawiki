@@ -3,6 +3,12 @@ Saral App supports remember credential feature . with the remember me feature we
 ***
 ### how does it work ?
 1. if user login and remember me toggle is (ON) then after logout credential will auto save in input field
+
+![image](https://user-images.githubusercontent.com/90024951/174764780-c77290f0-b54b-443a-aae2-845d9a32df8e.png)
+
 2. if user login and remember me toggle is (OFF) then after logout credential is not saved input field will empty
+
+![image](https://user-images.githubusercontent.com/90024951/174765096-b1bfeeb0-6fe6-4b60-8ff0-c601f1120030.png)
+
 3. if after logout credential is saved and we want to change credential then edit fields, toggle automatic (OFF) and (ON) again if want to save new credential depend on user.
 
