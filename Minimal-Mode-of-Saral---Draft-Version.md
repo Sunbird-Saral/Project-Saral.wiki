@@ -55,6 +55,7 @@ once the api hit we will get the exams array this can have more than one exam. w
 
 once we select any option from the dropdown we will get exam id from exams array using that exam id we will fetch roi
 `http://..../roi/{examId}`
+![image](https://user-images.githubusercontent.com/86999055/179516562-4aea83bf-3780-46b0-a791-a53baf3b387d.png)
 
 
 
@@ -70,3 +71,8 @@ once the exam data fetched  we will get exam id from exams array using that exam
 `http://..../roi/{examId}`
 
 directly it will load the roi according to examId
+
+
+![image](https://user-images.githubusercontent.com/86999055/179516637-7c6ea211-6401-4171-aa00-b5a764d6c15a.png)
+
+
