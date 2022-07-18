@@ -42,3 +42,31 @@ URL: $BASEURL/roi/:examId <br/>
 **SHARE APP DATA **: This feature is useful to troubleshoot issues with Saral App captured data and backend sync-up issues. Users can share this info with the support team directly for troubleshooting issues.<br/>
 ![image](https://user-images.githubusercontent.com/90024951/169042804-a2606835-1d81-4262-a900-215954a9a167.png) <br/>
 
+
+# Minimal mode configuration
+fetch exam array data from the `http://..../fetchStudentsandExamsByQuery` api by sending the body data as  
+
+`data: {
+    "classId":"0",
+     "section":"0"
+}`
+
+once the api hit we will get the exams array this can have more than one exam. within the exam array there is an property type which is use to show in dropdown menu at app side.
+
+once we select any option from the dropdown we will get exam id from exams array using that exam id we will fetch roi
+`http://..../roi/{examId}`
+
+
+
+# Regular mode configuration
+
+fetch exam array data from the `http://..../fetchStudentsandExamsByQuery` api by sending the body data as
+` data: {
+    "classId":"2",
+    "section":"D"
+}`
+
+once the exam data fetched  we will get exam id from exams array using that exam id we will fetch roi
+`http://..../roi/{examId}`
+
+directly it will load the roi according to examId
