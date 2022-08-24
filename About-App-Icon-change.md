@@ -15,7 +15,7 @@
 * mipmap-xxhdpi
 * mipmap-xxxhdpi
 
-3. copy above file and placed in 
+3. copy above file and placed in frontend folder
 
 > SaralApp\android\app\src\main\res
 
