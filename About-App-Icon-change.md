@@ -9,11 +9,11 @@ The icon of the app can be changed by going to these files in the frontend folde
 
 The icon will be in a round and square format
 
-* mipmap-hdpi
-* mipmap-mdpi
-* mipmap-xhdpi
-* mipmap-xxhdpi
-* mipmap-xxxhdpi
+* mipmap-mdpi resolution 1x
+* mipmap-hdpi resolution 1.5x
+* mipmap-xhdpi resolution 2x
+* mipmap-xxhdpi resolution 3x
+* mipmap-xxxhdpi resolution 4x
 
 
 
