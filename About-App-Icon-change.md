@@ -1,4 +1,4 @@
-**APP ICON**
+**APP ICON CHANGE**
 
 ***
 1. Generate icon of diffrent size and supporting platform
