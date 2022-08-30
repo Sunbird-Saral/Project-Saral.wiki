@@ -7,7 +7,7 @@
 
 > [editor 2](https://makeappicon.com/)
 
-2. download generated icon zip folder and extract in android folder you can se these file
+2. download generated icon zip folder and extract in android folder you can see these file
 
 * mipmap-mdpi
 * mipmap-hdpi
