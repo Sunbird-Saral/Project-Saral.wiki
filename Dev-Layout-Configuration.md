@@ -20,5 +20,4 @@
 |1_student_MCQOMR(30Q)-9digits|https://drive.google.com/file/d/13o2K2IDh4uqtktQO2hyv80dtbz65T-Go/view?usp=sharing|https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/v1.0/backend/data/layout/ANY_1S_9D_30Q_4omr_mcq.json|u002|tarento@123|3|A|Maths
 |up-8student-13q-omr-9digits|https://drive.google.com/file/d/13lORa6s8orbIYrcw0a7cRC24S6SI5Guk/view?usp=sharing|https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/v1.0/backend/data/layout/hindi_8s_13q_9d_omr.json|u001|tarento@123|9|C|Hindi
 |personal-details|https://drive.google.com/file/d/1FwhxLIC7bZ7ddTYWpQ2Rav_XV_GeWAH0/view?usp=sharing|https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/v1.0/backend/data/layout/personal_details.json|m001|tarento@123|-|-|personal-details|
-|beneficiary_details|https://drive.google.com/file/d/1FwhxLIC7bZ7ddTYWpQ2Rav_XV_GeWAH0/view?usp=sharing|https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/v1.0/backend/data/layout/personal_details.json|m001|tarento@123|-|-|personal-details|
 
