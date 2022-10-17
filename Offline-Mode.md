@@ -1,6 +1,17 @@
 > 1. When we login in to the app backend should have offline flag true then offline storage will work..
 
+    {
+    "name": "Dummy school 1",
+    "schoolId": "u001",
+    "password": "tarento@123",
+    "state": "up",
+    "autoSync": false,
+    "autoSyncFrequency": 600000,
+    "storeTrainingData": true,
+    "tags": true,
+    "supportEmail": "abc@gmail.com , xyz@gmail.com",
     "offlineMode": true
+  },
 
 > 2. When the internet is available, the user has to navigate to all the screens with specific selections for the first time. During subsequent app usage, the internet is not required to navigate and scan using the app.
 
