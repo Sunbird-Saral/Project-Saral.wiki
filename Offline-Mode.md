@@ -1,0 +1,39 @@
+> 1. When we login in to the app backend should have offline flag true then offline storage will work..
+
+    "offlineMode": true
+
+> 2. When the internet is available, the user has to navigate to all the screens with specific selections for the first time. During subsequent app usage, the internet is not required to navigate and scan using the app.
+
+> 3. When the internet is not available on the device, the user can navigate to screens and selections tried by the user when the internet is available.
+
+> 4. In offline mode we can scan the layout but we cannot save it . It will be stored in local storage and when net is available then we can hit save all scan Api
+
+> 5. user will be able to log in through Login Api Cache by entering schoolD and 
+password if any school hasn't cache then it would not logged in and will throw an 
+error "You don't have cache".
+
+> 6. in offline mode if user click on log-out it will just navigate to log-in page. if user close 
+the app and bring back the app that will be logged in the same school.
+ logout we don't erase any data.we have given an interface to switch multiple school
+ without loosing marks data and api cache.
+
+> 7. **we have remove user cache**: it will erase the logged in school's api cache except the marks.
+
+![IMG_20221017_130043](https://user-images.githubusercontent.com/91952702/196121468-eeb521c7-1f64-4b3d-8227-8d61f31824ab.jpg)
+
+***
+
+> 8. **remove all user cache**: it will erase the all schools api cache except the marks.
+
+![IMG_20221017_130104](https://user-images.githubusercontent.com/91952702/196121542-8a1de48a-37d0-42cf-b705-e404978f62c6.jpg)
+
+
+***
+>  9. in multiple user case if u logout current logged in school while you have network only logged in  school's data 
+will be stored in db and rest of data will be there in local and you can go one by one school and save it
+
+> 10. autosync process is not working in offline storage . 
+
+> 11. user will be able to log in through Login Api Cache by entering schoolD and 
+password if any school hasn't cache then it would not logged in and will throw an 
+error "You don't have cache".
