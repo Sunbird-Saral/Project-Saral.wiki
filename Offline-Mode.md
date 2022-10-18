@@ -1,4 +1,4 @@
-> 1. When we login in to the app backend should have offline flag true then offline storage will work..
+> 1. When we login into the app backend should have an offlineMode flag true, offline mode will be enabled.
 
     {
     "name": "Dummy school 1",
