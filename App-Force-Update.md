@@ -4,6 +4,8 @@
 
 1) An flag in the backend configuration with "isAppForceUpdateEnabled".
 
+```javascript
+
 {
     "name": "Dummy school 1",
     "schoolId": "u001",
@@ -17,7 +19,8 @@
     "offlineMode": true,
     "isAppForceUpdateEnabled": true
 
-  },
+  }
+```
 
 
 2) If the isAppForceUpdateEnabled flag is true then app force update feature will be triggered.
