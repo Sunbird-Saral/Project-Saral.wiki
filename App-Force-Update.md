@@ -28,5 +28,5 @@
 
 ![appForceUpdate](https://user-images.githubusercontent.com/86999055/203745089-11a24f18-69f6-4f22-805a-35439de93ed0.jpg)
 
-4) If there is any error occurred while populating alert message of app force update we are supporting to share error log with dev team.
+4) If there is any error occurred while populating alert message of app force update we are supporting to share logs which will have all the information.
 5) Multiple users on the same device- If marks Info already saved in device make sure that data don't lose.
