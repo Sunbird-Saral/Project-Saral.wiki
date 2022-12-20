@@ -16,6 +16,13 @@ On the Save Status screen includes a Review button for each student/result. The 
 ![1671522789183](https://user-images.githubusercontent.com/90024951/208613116-d2ba217a-edba-48aa-b00f-0b2dcfc157bf.jpg)
 
 # **Review button on Scan Status**
+* On the Scan Status screen include a Review button. The review button should show up scan results stored on-device storage for review before pushing to the backend. And user should be able to close the review screen to go back to Scan Status Screen.
+ 
+![1671523736230](https://user-images.githubusercontent.com/90024951/208616124-062fb1f3-bee0-42f4-9a87-412e1988b699.jpg)
+
+![1671523869207](https://user-images.githubusercontent.com/90024951/208616243-bd496c5c-dbb4-4232-ac74-117811e0ee8e.jpg)
+
+
 * In Minimal Mode, the Scan Data screen should have the same Review button to review scan results.
 
 ![1671523048398](https://user-images.githubusercontent.com/90024951/208613997-758932a9-9545-453a-8771-03784fe2a9f1.jpg)
