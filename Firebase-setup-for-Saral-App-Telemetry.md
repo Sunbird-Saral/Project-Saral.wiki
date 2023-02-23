@@ -1,0 +1,1 @@
+# Firebase setup for Saral App Telemetry
