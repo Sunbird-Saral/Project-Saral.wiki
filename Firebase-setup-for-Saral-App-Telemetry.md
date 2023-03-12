@@ -43,10 +43,7 @@ some libraries have to be installed to add firebase Google Analytics and firebas
       analytics().setAnalyticsCollectionEnabled(true);
        },[])
 
-       
-  
  **after adding all dependencie rebuild the app using npx react-native run-android**
 
-![Firebase Analytic Active user]("C:\Users\test\Pictures\Screenshots\Screenshot (166).png")
 
     
