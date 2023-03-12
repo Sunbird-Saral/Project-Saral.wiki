@@ -29,7 +29,24 @@ some libraries have to be installed to add firebase Google Analytics and firebas
   [firebase console](https://firebase.google.com/)
    
   To link the app after the project is created add **google-service.json**  under android/app
+
+  # Disable firebase Analytics data collection from app 
+  ## Temporarily disable collection
+
+   set the value of firebase_analytics_collection_enabled to false in your app's AndroidManifest.xml in the application
+  
+  ### < meta-data android:name="firebase_analytics_collection_enabled" android:value="false" />
+  
+   for re-enable firebase_analytics_collection_enabled have to add some line of ode in App.js file in frontend i.e
+ 
+    useEffect(async()=>{
+      analytics().setAnalyticsCollectionEnabled(true);
+       },[])
+
+       
   
  **after adding all dependencie rebuild the app using npx react-native run-android**
+
+![Firebase Analytic Active user]("C:\Users\test\Pictures\Screenshots\Screenshot (166).png")
 
     
