@@ -56,6 +56,8 @@ some libraries have to be installed to add firebase Google Analytics and firebas
   }
 }},[])
 
+__DEV__ variable. By default if you run your app with npx react-native run-android, it will run in Debug mode and __DEV__ will be true. In release mode, __DEV__ will be false.
+
   here **hasFBAnalyticsValue** is the flag which is come from backend as boolean form 
 
  **after adding all dependencie rebuild the app using npx react-native run-android**
