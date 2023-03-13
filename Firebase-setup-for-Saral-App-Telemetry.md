@@ -30,18 +30,33 @@ some libraries have to be installed to add firebase Google Analytics and firebas
    
   To link the app after the project is created add **google-service.json**  under android/app
 
-  # Disable firebase Analytics data collection from app 
-  ## Temporarily disable collection
+# App Debug Time
+  ## Enable or Disable firebase Analytics data collection from app 
 
-   set the value of firebase_analytics_collection_enabled to false in your app's AndroidManifest.xml in the application
+   set the value of firebase_analytics_collection_enabled to false for disable or true for enable in your app's [AndroidManifest.xml](https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/v1.0/frontend/SaralApp/android/app/src/main/AndroidManifest.xml) in the application
   
   ### < meta-data android:name="firebase_analytics_collection_enabled" android:value="false" />
+
+  ### < meta-data android:name="firebase_analytics_collection_enabled" android:value="true" />
   
-   for re-enable firebase_analytics_collection_enabled have to add some line of ode in App.js file in frontend i.e
+ # App Run Time
+   for enable or disable at run time environment firebase_analytics_collection_enabled in [App.js](https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/v1.0/frontend/SaralApp/App.js) file in frontend i.e
  
-    useEffect(async()=>{
-      analytics().setAnalyticsCollectionEnabled(true);
-       },[])
+   useEffect(async()=>{
+    let hasFBAnalytics = await getLoginData();
+
+    const hasFBAnalyticsValue = hasFBAnalytics.school && hasFBAnalytics.school.enableFBAnalytics
+
+    if(hasFBAnalyticsValue != null){
+    if (__DEV__) {
+      analytics().setAnalyticsCollectionEnabled(hasFBAnalyticsValue);
+      crashlytics().setCrashlyticsCollectionEnabled(hasFBAnalyticsValue);}  else{
+      analytics().setAnalyticsCollectionEnabled(hasFBAnalyticsValue);
+      crashlytics().setCrashlyticsCollectionEnabled(hasFBAnalyticsValue);
+  }
+}},[])
+
+  here **hasFBAnalyticsValue** is the flag which is come from backend as boolean form 
 
  **after adding all dependencie rebuild the app using npx react-native run-android**
 
