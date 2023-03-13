@@ -40,7 +40,7 @@ some libraries have to be installed to add firebase Google Analytics and firebas
   ### < meta-data android:name="firebase_analytics_collection_enabled" android:value="true" />
   
  # App Run Time
-   for enable or disable at run time environment firebase_analytics_collection_enabled in [App.js](https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/v1.0/frontend/SaralApp/App.js) file in frontend i.e
+   for enable or disable at run time environment firebase_analytics_collection_enabled in App.js file frontend/SaralApp/App.js 
  
    useEffect(async()=>{
     let hasFBAnalytics = await getLoginData();
