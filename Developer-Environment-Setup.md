@@ -64,7 +64,7 @@ https://jupyter.org/
 
    * [https://<domain/host>/api-docs/saral/frontend/](https://<domain/host>/api-docs/saral/frontend/)
 
-   * [https://saral-dev-api.anuvaad.org/api-docs/saral/maintenance/](https://saral-dev-api.anuvaad.org/api-docs/saral/maintenance/)
+   * [https://<domain/host>/api-docs/saral/maintenance/](https://saral-dev-api.anuvaad.org/api-docs/saral/maintenance/)
    
 # Backend DevOps #
 
