@@ -55,6 +55,8 @@ __DEV__ variable. By default if you run your app with npx react-native run-andro
 
   here **hasFBAnalyticsValue** is the flag which is come from backend as boolean form 
 
+**if mobile is not connected with internet then data will not pushed to the firebase**
+
  **after adding all dependencie rebuild the app using npx react-native run-android**
 
 **Firebase Pricing plans**
@@ -64,6 +66,8 @@ Get started at no cost,then pay as you go.
 Firebase service will be free of cost for some time but after some time events triggered it will be chargeable
 
 here is the link for know all plans [pricing plans](https://firebase.google.com/pricing#blaze-calculator)
+
+
 
 
     
