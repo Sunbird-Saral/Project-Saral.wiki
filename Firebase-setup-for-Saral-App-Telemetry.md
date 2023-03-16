@@ -25,19 +25,17 @@ some libraries have to be installed to add firebase Google Analytics and firebas
     classpath "com.google.firebase:firebase-iid:19.0.0"
     classpath 'com.google.firebase:firebase-crashlytics-gradle:2.7.1'
 
-  To link the app to firebase, go to the firebae console and make project 
-  [firebase console](https://firebase.google.com/)
+
+# add In your **frontend/SaralApp/android/app/src/main/AndroidManifest.xml** 
+
+   < meta-data android:name="firebase_analytics_collection_enabled" android:value="true" />
    
-  To link the app after the project is created add **google-service.json**  under android/app
+   < meta-data android:name="firebase_crashlytics_collection_enabled" android:value="true" />
 
-# Firebase Analytics build time configuration
-  ## Enable or Disable firebase Analytics data collection from app 
-
-   set the value of firebase_analytics_collection_enabled to false for disable or true for enable in your app's [AndroidManifest.xml](https://github.com/Sunbird-Saral/Project-Saral/blob/v1-develop/v1.0/frontend/SaralApp/android/app/src/main/AndroidManifest.xml) in the application
-  
-  ### < meta-data android:name="firebase_analytics_collection_enabled" android:value="false" />
-
-  ### < meta-data android:name="firebase_analytics_collection_enabled" android:value="true" />
+  ### To link the app to firebase, go to the firebae console and make project 
+###   [firebase console](https://firebase.google.com/)
+   
+###   To link the app after the project is created add **google-service.json**  under android/app
   
  # Firebase Analytics Run time configuration 
    for enable or disable at run time environment firebase_analytics_collection_enabled in App.js file **frontend/SaralApp/App.js** 
@@ -46,21 +44,24 @@ some libraries have to be installed to add firebase Google Analytics and firebas
     let hasFBAnalytics = await getLoginData();
 
     const hasFBAnalyticsValue = hasFBAnalytics.school && hasFBAnalytics.school.enableFBAnalytics
-
     if(hasFBAnalyticsValue != null){
     if (__DEV__) {
       analytics().setAnalyticsCollectionEnabled(hasFBAnalyticsValue);
       crashlytics().setCrashlyticsCollectionEnabled(hasFBAnalyticsValue);}  else{
       analytics().setAnalyticsCollectionEnabled(hasFBAnalyticsValue);
-      crashlytics().setCrashlyticsCollectionEnabled(hasFBAnalyticsValue);
-  }
-}},[])
+      crashlytics().setCrashlyticsCollectionEnabled(hasFBAnalyticsValue);}}},[])
 
 __DEV__ variable. By default if you run your app with npx react-native run-android, it will run in Debug mode and __DEV__ will be true. In release mode, __DEV__ will be false.
 
   here **hasFBAnalyticsValue** is the flag which is come from backend as boolean form 
 
 **Firebase Pricing plans**
+
+Get started at no cost,then pay as you go.
+
+Firebase service will be free of cost for some time but after some time events triggered it will be chargeable
+
+here is the link for know all plans [pricing plans](https://firebase.google.com/pricing#blaze-calculator)
 
 
 
