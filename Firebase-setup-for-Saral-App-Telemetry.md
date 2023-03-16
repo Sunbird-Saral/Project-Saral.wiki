@@ -40,7 +40,28 @@ some libraries have to be installed to add firebase Google Analytics and firebas
  # Firebase Analytics Run time configuration 
    for enable or disable at run time environment firebase_analytics_collection_enabled in App.js file **frontend/SaralApp/App.js** 
  
-   useEffect(async()=>{
+ ##  You need to add flag in login api
+ 
+  > /schools/login
+
+**response from api**
+> "school": {
+>         "storeTrainingData": true,
+>         "name": "Dummy school 4",
+>         "schoolId": "u002",
+>         "state": "up",
+>         "district": "district1",
+>         "autoSync": true,
+>         "autoSyncFrequency": 900000,
+>         "tags": true,
+>         "autoSyncBatchSize": 10,
+>         "offlineMode": true,
+>         "isAppForceUpdateEnabled": false,
+>         "**isFBAnalyticsEnabled**": **true**,
+>         "userId": "u002"
+>     },
+   
+useEffect(async()=>{
     let hasFBAnalytics = await getLoginData();
 
     const hasFBAnalyticsValue = hasFBAnalytics.school && hasFBAnalytics.school.enableFBAnalytics
