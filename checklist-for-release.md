@@ -9,4 +9,5 @@
 9. Always test your apk with up url as well .
 10. Documentation to be verified and published @ https://saral.sunbird.org/.
 11. attach aab file with the release .
+12. attach test case report of jest unit test case .
 
