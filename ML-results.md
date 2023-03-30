@@ -1,4 +1,4 @@
-# Alphanumeric Handwritten model
+# Handwritten Alphanumeric model
 
 ### Iteration 1:
 Model accuracy - 99.80%\
@@ -12,7 +12,7 @@ Dataset trained on - Existing dataset + NIST misclassifications (after inference
 Model accuracy - 94.10%\
 Dataset trained on - Existing dataset + manually collected dataset (~1K images)
 
-# Digits Handwritten model
+# Handwritten Digits model
 
 ### Iteration 1:
 Model accuracy - 99.90%\
