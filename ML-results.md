@@ -52,7 +52,7 @@ Dataset trained on - Existing dataset + NIST missclassifications (from previous 
 ![603](https://user-images.githubusercontent.com/104554231/228728435-02f347f2-6121-4b07-9c71-1aeaa57d87dc.png)
 ![img031-025](https://user-images.githubusercontent.com/104554231/228728438-d539773f-d99b-4232-8572-7e2004ca8310.jpg)
 
-### Some misclassifications
+### Some unhandled misclassifications
 
 ![23858](https://user-images.githubusercontent.com/104554231/228728701-e26bcd8d-f14b-4e94-bc4b-b69d7d90594b.png)
 ![26248](https://user-images.githubusercontent.com/104554231/228728704-bb95de7b-6c58-4c1b-87c1-f18482aef419.png)
