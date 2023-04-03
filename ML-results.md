@@ -2,34 +2,34 @@
 
 ### Iteration 1:
 Model accuracy - 99.80%\
-Dataset trained on - Existing dataset
+Dataset trained on - Existing dataset\
 Reasoning - Model is trained on this particular dataset, so accuracy is high
 
 ### Iteration 2:
 Model accuracy - 93.90%\
-Dataset trained on - Existing dataset + NIST misclassifications (after inference using old model)
+Dataset trained on - Existing dataset + NIST misclassifications (after inference using old model)\
 Reasoning - As NIST is a completely new dataset, the accuracy falls down compared to Iteration 1
 
 ### Iteration 3:
 Model accuracy - 94.10%\
-Dataset trained on - Existing dataset + manually collected dataset (~1K images)
+Dataset trained on - Existing dataset + manually collected dataset (~1K images)\
 Reasoning - Trained on manually collected dataset
 
 # Handwritten Digits model
 
 ### Iteration 1:
 Model accuracy - 99.90%\
-Dataset trained on - Existing dataset
+Dataset trained on - Existing dataset\
 Reasoning - Model is trained on this particular dataset, so accuracy is high
 
 ### Iteration 2:
 Model accuracy - 99.70%\
-Dataset trained on - Existing dataset + NIST data + inference on production dataset (~50 images)
+Dataset trained on - Existing dataset + NIST data + inference on production dataset (~50 images)\
 Reasoning - Model is trained on NIST and around 50 samples of production data
 
 ### Iteration 3:
 Model accuracy - 98.30%\
-Dataset trained on - Existing dataset + NIST missclassifications (from previous model in Iteration 3) + manually collected dataset (~8.6K images)
+Dataset trained on - Existing dataset + NIST missclassifications (from previous model in Iteration 3) + manually collected dataset (~8.6K images)\
 Reasoning: Model is trained on NIST misclassifications and manually collected production data (~8.6K images)
 
 # Sample dataset images
