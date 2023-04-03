@@ -64,5 +64,5 @@ Reasoning: Model is trained on NIST misclassifications and manually collected pr
 ![26248](https://user-images.githubusercontent.com/104554231/228728704-bb95de7b-6c58-4c1b-87c1-f18482aef419.png)
 ![32136](https://user-images.githubusercontent.com/104554231/228728706-69d44871-198c-4e4c-a329-870003f4416d.png)
 ![32225](https://user-images.githubusercontent.com/104554231/228728708-2426f1c9-cbb2-485c-8eeb-e99ff171ce26.png)
-![33026](https://user-images.githubusercontent.com/104554231/228728710-6d2143e8-d810-4a7e-a01b-7e5ceb18e4fc.png)
+![33026](https://user-images.githubusercontent.com/104554231/228728710-6d2143e8-d810-4a7e-a01b-7e5ceb18e4fc.png)\
 Reasoning: Generally occurs if the digits are written in corners of the cell/ overwriting by user
