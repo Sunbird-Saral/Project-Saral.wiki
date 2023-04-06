@@ -1,58 +1,67 @@
 # Handwritten Alphanumeric model
 
 ### Iteration 1:
-Model trained and inference on - Existing dataset\
-Model accuracy achieved - 99.80%
+| Model details                  | Dataset          | Accuracy achieved |
+|--------------------------------|------------------|-------------------|
+| Model trained and inference on | Existing dataset | 99.80%            |
+| Model inference on             | NIST dataset     | 62.70%            |
+| Average across all datasets    | -                | 81.25%            |
 
-Model inference on - NIST dataset (unseen dataset)\
-Model accuracy achieved - 62.70%
-
-**Average accuracy across all datasets - 81.25%**\
 Reasoning - As model is trained on the existing dataset, doesn't perform good on NIST dataset
 
 ### Iteration 2:
-Model trained on - existing dataset + NIST misclassifications (after inference using old model)\
-Model accuracy achieved -83.30%\
+| Model details               | Dataset                                     | Accuracy achieved |
+|-----------------------------|---------------------------------------------|-------------------|
+| Model trained on            | Existing dataset +  NIST misclassifications | 83.30%            |
+
 Reasoning - After training the model on NIST misclassifications, improvement in accuracy
 
 ### Iteration 3:
-Model trained on - existing dataset + NIST misclassifications (after inference using previous checkpoint)\
-Model accuracy achieved - 93.90%\
+
+| Model details               | Dataset                                     | Accuracy achieved |
+|-----------------------------|---------------------------------------------|-------------------|
+| Model trained on            | Existing dataset +  NIST misclassifications | 93.90%            |
+
 Reasoning - After training the model on NIST misclassifications as per previous checkpoint, improvement in accuracy
 
 ### Iteration 4:
-Model trained on - existing dataset + manually collected dataset from sheets (~1K images)\
-Model accuracy achieved - 94.10%\
+| Model details               | Dataset                                                                  | Accuracy achieved |
+|-----------------------------|--------------------------------------------------------------------------|-------------------|
+| Model trained on            | Existing dataset +  manually collected dataset from  sheets (~1K samples) | 93.90%            |
+
 Reasoning - Training the model upon previous checkpoint and adding manually collected data, improvement in accuracy
 
 # Handwritten Digits model
 
 ### Iteration 1:
-Model trained and inference on - Existing dataset\
-Model accuracy achieved - 99.90%
+| Model details                  | Dataset                                | Accuracy achieved |
+|--------------------------------|----------------------------------------|-------------------|
+| Model trained and inference on | Existing dataset                       | 99.90%            |
+| Model inference on             | NIST dataset                           | 60.00%            |
+| Model inference on             | Obtained production data (~50 samples) | 97.70%            |
+| Average across all datasets    | -                                      | 85.80%            |
 
-Model inference on - NIST dataset (unseen data)\
-Model accuracy achieved - 60.00%
-
-Model inference on - obtained production data (~50 samples)\
-Model accuracy achieved - 97.70%
-
-**Average accuracy across all datasets - 85.8%**\
 Reasoning - As model is trained on the existing dataset, doesn't perform good on NIST dataset
 
 ### Iteration 2:
-Model trained on - Existing dataset + NIST misclasifications\
-Model accuracy - 96.40%\
+| Model details               | Dataset                                    | Accuracy achieved |
+|-----------------------------|--------------------------------------------|-------------------|
+| Model trained  on           | Existing dataset +  NIST misclasifications | 96.40%            |
+
 Reasoning - After training the model on NIST misclassifications, improvement in accuracy
 
 ### Iteration 3:
-Model trained on - Existing dataset + NIST misclasifications + production dataset (~50 samples)\
-Model accuracy - 99.70%\
+| Model details               | Dataset                                                                        | Accuracy achieved |
+|-----------------------------|--------------------------------------------------------------------------------|-------------------|
+| Model trained  on           | Existing dataset +  NIST misclasifications + production dataset (~50 samples) | 99.70%            |
+
 Reasoning: After training the model on NIST misclassifications and production dataset, improvement in accuracy
 
 ### Iteration 4:
-Model trained on - Existing dataset + NIST misclasifications + manually collected dataset from sheets (~8.6k samples)\
-Model accuracy - 98.30%\
+| Model details               | Dataset                                                                                              | Accuracy achieved |
+|-----------------------------|------------------------------------------------------------------------------------------------------|-------------------|
+| Model trained  on           | Existing dataset +  NIST misclasifications + manually collected dataset from sheets (~8.6k samples) | 98.30%            |
+
 Reasoning: As averaging upon a large production dataset, the accuracy slightly dips as compared to iteration 3
 
 # Sample dataset images
